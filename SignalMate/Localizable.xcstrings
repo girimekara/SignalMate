@@ -1,0 +1,1005 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld dBm": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dBm"
+          }
+        }
+      }
+    },
+    "%lld devices nearby": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近くに%lld台"
+          }
+        }
+      }
+    },
+    "%lld of %lld saved (free plan)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld台を保存中（無料プラン）"
+          }
+        }
+      }
+    },
+    "%lld saved": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld台を保存中"
+          }
+        }
+      }
+    },
+    "A device that is asleep, switched off, out of battery, or charging usually broadcasts nothing — and no app can find a silent device. This includes Apple Pencil while it is attached to an iPad or asleep, and many earbuds while they sit in a closed case.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スリープ中・電源オフ・電池切れ・充電中の機器は、通常なにも電波を出していません。沈黙している機器は、どのアプリでも見つけられません。iPadに吸着中やスリープ中のApple Pencil、閉じたケースの中のイヤホンの多くがこれに当たります。"
+          }
+        }
+      }
+    },
+    "Apple Pencil Pro and AirPods also work with Apple's Find My app, which can show their last known location. Check Find My first, then use SignalMate to close in once the device is awake.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Pencil ProとAirPodsはAppleの「探す」アプリにも対応していて、最後に確認された場所が表示されることがあります。まず「探す」を確認し、機器が起きたらSignalMateで近づいていってください。"
+          }
+        }
+      }
+    },
+    "Beep and vibrate as you get closer": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近づくほどビープ音と振動が速くなる"
+          }
+        }
+      }
+    },
+    "Beep and vibration that speed up as you get closer": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近づくほど速くなるビープ音と振動"
+          }
+        }
+      }
+    },
+    "Bluetooth": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth"
+          }
+        }
+      }
+    },
+    "Bluetooth LE not supported": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth LEに非対応です"
+          }
+        }
+      }
+    },
+    "Bluetooth is off": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetoothがオフです"
+          }
+        }
+      }
+    },
+    "Bluetooth permission needed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetoothの許可が必要です"
+          }
+        }
+      }
+    },
+    "Broadcast name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロードキャスト名"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "Close by": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近い"
+          }
+        }
+      }
+    },
+    "Collecting signal history…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号履歴を集めています…"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続中"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細"
+          }
+        }
+      }
+    },
+    "Device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器"
+          }
+        }
+      }
+    },
+    "Device ID": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器ID"
+          }
+        }
+      }
+    },
+    "Everything in Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proの全機能"
+          }
+        }
+      }
+    },
+    "Far": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠い"
+          }
+        }
+      }
+    },
+    "Free plan saves up to %lld devices.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料プランでは%lld台まで保存できます。"
+          }
+        }
+      }
+    },
+    "Getting closer": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近づいています"
+          }
+        }
+      }
+    },
+    "Getting farther": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠ざかっています"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプ"
+          }
+        }
+      }
+    },
+    "Hide unnamed devices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前のない機器を隠す"
+          }
+        }
+      }
+    },
+    "ID %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        }
+      }
+    },
+    "Keep this screen open and move around slowly. Devices that are asleep, switched off, or charging may not send any signal — see Help for what can and cannot be found.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この画面を開いたまま、ゆっくり移動してください。スリープ中・電源オフ・充電中の機器は信号を出していないことがあります。見つけられる機器と見つけられない機器はヘルプを見てください。"
+          }
+        }
+      }
+    },
+    "Last seen": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出"
+          }
+        }
+      }
+    },
+    "Last seen place recorded": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出場所の記録日時"
+          }
+        }
+      }
+    },
+    "Last-seen place": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出場所"
+          }
+        }
+      }
+    },
+    "Last-seen place recorded": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出場所を記録済み"
+          }
+        }
+      }
+    },
+    "Last-seen place recorded on a map": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出場所を地図に記録"
+          }
+        }
+      }
+    },
+    "Location recording is on. The place will appear here after this device is seen again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所の記録はオンです。この機器が次に検出されたら、ここに場所が表示されます。"
+          }
+        }
+      }
+    },
+    "Measuring…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測定中…"
+          }
+        }
+      }
+    },
+    "Name this device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この機器に名前を付ける"
+          }
+        }
+      }
+    },
+    "Nearby": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近く"
+          }
+        }
+      }
+    },
+    "Nearby Devices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近くの機器"
+          }
+        }
+      }
+    },
+    "No devices found yet": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ機器が見つかりません"
+          }
+        }
+      }
+    },
+    "No saved devices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存した機器はありません"
+          }
+        }
+      }
+    },
+    "Not far": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "それほど遠くない"
+          }
+        }
+      }
+    },
+    "Not in range — last seen %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "範囲外 — 最終検出 %@"
+          }
+        }
+      }
+    },
+    "Not seen yet": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだ検出されていません"
+          }
+        }
+      }
+    },
+    "Not supported on this device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この端末では使えません"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オン"
+          }
+        }
+      }
+    },
+    "One-time purchase. No subscription, ever.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "買い切りです。サブスクではありません。"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を開く"
+          }
+        }
+      }
+    },
+    "Open in Maps": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マップで開く"
+          }
+        }
+      }
+    },
+    "Out of range": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "範囲外"
+          }
+        }
+      }
+    },
+    "Permission needed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "許可が必要です"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Pro feature": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro機能"
+          }
+        }
+      }
+    },
+    "Reading the signal": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号の読み方"
+          }
+        }
+      }
+    },
+    "Record where it was last seen (Pro)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後に見た場所を記録する（Pro）"
+          }
+        }
+      }
+    },
+    "Remove from saved": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存から削除"
+          }
+        }
+      }
+    },
+    "Restarting…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再起動中…"
+          }
+        }
+      }
+    },
+    "Restore Purchase": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "購入を復元"
+          }
+        }
+      }
+    },
+    "Save name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前を保存"
+          }
+        }
+      }
+    },
+    "Save the devices you lose most often — earbuds, a stylus, a tracker. SignalMate remembers when (and with Pro, where) it last heard each one.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "よくなくす機器（イヤホン、スタイラス、トラッカーなど）を保存してください。SignalMateが最後に検出した時刻を覚えています（Proでは場所も）。"
+          }
+        }
+      }
+    },
+    "Save this device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この機器を保存"
+          }
+        }
+      }
+    },
+    "Save unlimited devices (free plan: 3)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器を無制限に保存（無料プランは3台まで）"
+          }
+        }
+      }
+    },
+    "Save unlimited devices with Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proで機器を無制限に保存"
+          }
+        }
+      }
+    },
+    "Saved": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存済み"
+          }
+        }
+      }
+    },
+    "Saved Devices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存した機器"
+          }
+        }
+      }
+    },
+    "Saved device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存した機器"
+          }
+        }
+      }
+    },
+    "Scanning": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキャン中"
+          }
+        }
+      }
+    },
+    "Search devices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器を検索"
+          }
+        }
+      }
+    },
+    "Search feedback": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探索フィードバック"
+          }
+        }
+      }
+    },
+    "Searching for nearby devices stays free forever. Pro just adds the extras — try the search first, pay only if it helps.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近くの機器を探す機能はずっと無料です。Proは追加機能だけです。まず探してみて、役に立ったら購入してください。"
+          }
+        }
+      }
+    },
+    "Searching is free forever. Pro adds unlimited saved devices, last-seen place recording, and beep + vibration feedback.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探す機能はずっと無料です。Proでは保存無制限、最終検出場所の記録、ビープ音＋振動フィードバックが使えます。"
+          }
+        }
+      }
+    },
+    "Seen %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検出 %@"
+          }
+        }
+      }
+    },
+    "Signal history": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号履歴"
+          }
+        }
+      }
+    },
+    "Signal strength (dBm) is a rough guide, not a distance. Walls, furniture, your body, and which way the device is facing all change it. Walk slowly, pause in each spot, and follow the trend — getting stronger means you are probably getting closer.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号強度（dBm）は距離ではなく目安です。壁、家具、あなたの体、機器の向きで変わります。ゆっくり歩いて各場所で立ち止まり、傾向を見てください。強くなっていれば、近づいている可能性が高いです。"
+          }
+        }
+      }
+    },
+    "Signal strength is a rough guide. Walls, your body, and device orientation all affect it, so walk slowly and watch the trend.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号強度は目安です。壁、体、機器の向きで変わるので、ゆっくり歩いて傾向を見てください。"
+          }
+        }
+      }
+    },
+    "SignalMate Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SignalMate Pro"
+          }
+        }
+      }
+    },
+    "SignalMate Pro is active. Thank you!": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SignalMate Proが有効です。ありがとうございます！"
+          }
+        }
+      }
+    },
+    "SignalMate listens for the Bluetooth signals nearby devices broadcast and shows how strong each one is. Stronger usually means closer. It works best for earbuds, headphones, speakers, trackers, watches, and other devices that are awake and advertising.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SignalMateは近くの機器が出しているBluetooth信号を聞き取り、それぞれの強さを表示します。強いほど近いのが普通です。起きて電波を出しているイヤホン、ヘッドホン、スピーカー、トラッカー、時計などに最も効果があります。"
+          }
+        }
+      }
+    },
+    "SignalMate needs Bluetooth permission to see nearby devices. You can allow it in Settings.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近くの機器を見るにはBluetoothの許可が必要です。設定で許可できます。"
+          }
+        }
+      }
+    },
+    "SignalMate records where your phone was when it last heard this device, so you know where to start looking.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この機器を最後に検出したときのスマホの場所を記録するので、どこから探し始めればいいか分かります。"
+          }
+        }
+      }
+    },
+    "Some devices show no name, or a name you do not recognize. That is normal: iOS hides some names, and nearby devices belonging to other people also appear. Save your own devices and give them names you recognize.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前が表示されない機器や、見覚えのない名前の機器もあります。これは正常です。iOSが名前を隠すことがあり、近くの他人の機器も表示されます。自分の機器を保存して、分かる名前を付けてください。"
+          }
+        }
+      }
+    },
+    "Starting Bluetooth…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetoothを起動中…"
+          }
+        }
+      }
+    },
+    "Starting…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動中…"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状態"
+          }
+        }
+      }
+    },
+    "Steady": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安定"
+          }
+        }
+      }
+    },
+    "The Pro product is not available yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro商品はまだ利用できません。"
+          }
+        }
+      }
+    },
+    "This device does not support Bluetooth Low Energy scanning.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この端末はBluetooth Low Energyのスキャンに対応していません。"
+          }
+        }
+      }
+    },
+    "This device is no longer sending a signal SignalMate can hear. It may have gone to sleep, been switched off, or moved out of range.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この機器は、SignalMateが聞き取れる信号をもう出していません。スリープした、電源が切れた、または範囲外に移動した可能性があります。"
+          }
+        }
+      }
+    },
+    "This is a rough guide, not a distance. Walk slowly, pause, and watch whether the signal gets stronger or weaker.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これは距離ではなく目安です。ゆっくり歩いて立ち止まり、信号が強くなるか弱くなるかを見てください。"
+          }
+        }
+      }
+    },
+    "To wake a device up: open its case, press its button, move it, or take it off the charger. Then watch the Nearby list.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "機器を起こすには、ケースを開ける、ボタンを押す、動かす、充電器から外すなどしてください。その後、「近く」リストを見てください。"
+          }
+        }
+      }
+    },
+    "Turn Bluetooth on in Settings or Control Center, then come back here.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定またはコントロールセンターでBluetoothをオンにして、ここに戻ってください。"
+          }
+        }
+      }
+    },
+    "Turn on last-seen place recording": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終検出場所の記録をオンにする"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明"
+          }
+        }
+      }
+    },
+    "Unknown device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前のない機器"
+          }
+        }
+      }
+    },
+    "Unlock Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proをアンロック"
+          }
+        }
+      }
+    },
+    "Very close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "とても近い"
+          }
+        }
+      }
+    },
+    "Very far / weak": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "とても遠い／弱い"
+          }
+        }
+      }
+    },
+    "What SignalMate can find": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SignalMateで見つけられるもの"
+          }
+        }
+      }
+    },
+    "What it cannot find": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見つけられないもの"
+          }
+        }
+      }
+    }
+  }
+}
