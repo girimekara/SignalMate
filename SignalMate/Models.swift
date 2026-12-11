@@ -54,10 +54,10 @@ enum ProximityBand {
 
     static func band(forSmoothedRSSI rssi: Double) -> ProximityBand {
         switch rssi {
-        case -55...: return .veryClose
-        case -65..<(-55): return .close
-        case -75..<(-65): return .nearby
-        case -85..<(-75): return .far
+        case -55.0...: return .veryClose
+        case -65.0..<(-55.0): return .close
+        case -75.0..<(-65.0): return .nearby
+        case -85.0..<(-75.0): return .far
         default: return .veryFar
         }
     }
